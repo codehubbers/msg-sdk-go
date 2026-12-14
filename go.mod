@@ -1,3 +1,5 @@
 module msg-sdk-go
 
-go 1.23.4
+go 1.18
+
+require golang.org/x/crypto v0.17.0
